@@ -17,7 +17,7 @@ const config: QuartzConfig = {
     },
     locale: "ko-KR",
     baseUrl: "kb.jeju43.info",
-    ignorePatterns: ["private", "templates", ".obsidian", "raw"],
+    ignorePatterns: ["private", "templates", ".obsidian", "raw", "CLAUDE.md", "index-internal.md", "log.md"],
     defaultDateType: "modified",
     theme: {
       fontOrigin: "googleFonts",

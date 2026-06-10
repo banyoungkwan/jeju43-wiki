@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kb.jeju43.info/sitemap.xml
